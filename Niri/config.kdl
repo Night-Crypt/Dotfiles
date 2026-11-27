@@ -311,6 +311,16 @@ window-rule {
 	}
 
 }
+
+window-rule {
+    match app-id="xwaylandvideobridge"
+    open-floating true
+    open-focused false
+    opacity 0.0
+    default-column-width { fixed 1; }
+    default-window-height { fixed 1; }
+}
+
 // Work around WezTerm's initial configure bug
 // by setting an empty default-column-width.
 window-rule {
